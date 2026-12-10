@@ -12,18 +12,19 @@
 <nav aria-label="Site"><div class="wrap"><a href="/">Home</a><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms of service</a></div></nav>
 <main><div class="wrap">
 <h1>Privacy policy</h1>
-<p class="date">Last updated 8 December 2026</p>
-<p>This policy covers Clipwyrd poster, the publishing tool of the Clipwyrd and Retoldly channels, and this website.</p>
+<p class="date">Last updated 10 December 2026</p>
+<p>This policy covers Clipwyrd poster, the publishing tool of the Clipwyrd, Retoldly, Clipwyrd Deutsch and Driftwise channels, and this website.</p>
 <h2>Who uses the tool</h2>
-<p>Only the owner of the Clipwyrd and Retoldly channels signs in to Clipwyrd poster, with the Google account that holds those channels. The tool is not offered to the public.</p>
+<p>Only the owner of these channels signs in to Clipwyrd poster, with the Google account that holds those channels. The tool is not offered to the public.</p>
 <h2>What the tool accesses</h2>
 <ul>
 <li>Permission to upload videos to the signed-in account's own YouTube channel (YouTube Data API scope <code>youtube.upload</code>), so it can publish the channel's videos with their title, description and release time.</li>
-<li>Read-only access to that channel (scope <code>youtube.readonly</code>), used only to list the channel's own uploads and check that each video was published and never uploaded twice.</li>
+<li>Read-only access to that channel (scope <code>youtube.readonly</code>), used only to list the channel's own uploads and check that each video was published and never uploaded twice, and to read each of its own videos' public view, like and comment counts.</li>
+<li>Read-only access to that channel's own YouTube Analytics (scope <code>yt-analytics.readonly</code>), used only to read each of its own videos' audience retention and average view duration, as totals for the video.</li>
 </ul>
-<p>It does not read the account's email, contacts, other files, viewing history or any data about viewers.</p>
+<p>It does not read the account's email, contacts, other files or viewing history, and no data about individual viewers: YouTube Analytics only gives totals for each video.</p>
 <h2>What is stored</h2>
-<p>The only thing kept is the sign-in token Google issues after the owner's consent. It is stored as an encrypted secret of the channels' private code repository and used only by the job that uploads the channels' videos. Nothing is sold, shared with third parties or used for advertising.</p>
+<p>Kept are the sign-in token Google issues after the owner's consent, and the per-video totals above (views, likes, comments, retention and average view duration of the channel's own videos), written once a day to the channels' private code repository. The token is stored as an encrypted secret of that repository and used only by the job that uploads the channels' videos and reads those totals. Nothing is sold, shared with third parties or used for advertising.</p>
 <h2>Google API Services</h2>
 <p>Clipwyrd poster's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. It uses YouTube API Services; Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <h2>Withdrawing access</h2>
