@@ -19,6 +19,7 @@
 <h2>What the tool accesses</h2>
 <ul>
 <li>Permission to upload videos to the signed-in account's own YouTube channel (YouTube Data API scope <code>youtube.upload</code>), so it can publish the channel's videos with their title, description and release time.</li>
+<li>Permission to manage that channel's own videos (scope <code>youtube</code>), used only to change the settings of videos this tool uploaded: setting one to private on the owner's request, or correcting its category, title or description. It does not delete videos, comment, subscribe or change anything else on the account.</li>
 <li>Read-only access to that channel (scope <code>youtube.readonly</code>), used only to list the channel's own uploads and check that each video was published and never uploaded twice, and to read each of its own videos' public view, like and comment counts.</li>
 <li>Read-only access to that channel's own YouTube Analytics (scope <code>yt-analytics.readonly</code>), used only to read each of its own videos' audience retention and average view duration, as totals for the video.</li>
 </ul>
